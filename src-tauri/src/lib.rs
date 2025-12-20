@@ -9,7 +9,8 @@ use std::{
 fn orca_root() -> PathBuf {
     dirs_next::home_dir()
         .unwrap_or_else(|| PathBuf::from("/"))
-        .join("Library/Application Support/OrcaSlicer")
+        .join("Library/Application Support/Snapmaker_Orca")
+        // .join("Library/Application Support/OrcaSlicer")
 }
 
 fn user_filament_dirs() -> Vec<PathBuf> {
